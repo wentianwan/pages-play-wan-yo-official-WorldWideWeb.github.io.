@@ -16,7 +16,7 @@ let app = {
         init: function () {
             let that = this;
             $.ajax({
-                url: "https://cdn.bintian.net/api/settings.json",
+                url: "https://api.bintian.net/api/settings.json",
                 type: "get",
                 dataType: "json",
                 success: function (data) {
@@ -32,7 +32,7 @@ let app = {
             })
 
             $.ajax({
-                url: "https://cdn.bintian.net/api/sites.json",
+                url: "https://api.bintian.net/api/sites.json",
                 type: "get",
                 dataType: "json",
                 success: function (data) {
